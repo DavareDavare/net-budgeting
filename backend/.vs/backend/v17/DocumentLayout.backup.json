@@ -1,0 +1,376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\tests\\transactiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\tests\\transactiontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\tests\\salarytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\tests\\salarytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\services\\transactionschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\services\\transactionschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\tests\\accounttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\tests\\accounttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\services\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\services\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\controllers\\salarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\controllers\\salarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\models\\salarymonth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\models\\salarymonth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\controllers\\savingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\controllers\\savingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\controllers\\plannedtransactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\controllers\\plannedtransactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\controllers\\recurringtransactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\controllers\\recurringtransactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\services\\salarycalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\services\\salarycalculationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\models\\salaryprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\models\\salaryprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\models\\salarycalculationmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\models\\salarycalculationmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\models\\saving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\models\\saving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|c:\\users\\davare\\documents\\net-budgeting\\backend\\backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EB68B8E4-91F6-47EA-9559-5923BCB22993}|backend\\backend.csproj|solutionrelative:backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountTests.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Tests\\AccountTests.cs",
+              "RelativeDocumentMoniker": "backend\\Tests\\AccountTests.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Tests\\AccountTests.cs",
+              "RelativeToolTip": "backend\\Tests\\AccountTests.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwFUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T13:15:15.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SalaryTests.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Tests\\SalaryTests.cs",
+              "RelativeDocumentMoniker": "backend\\Tests\\SalaryTests.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Tests\\SalaryTests.cs",
+              "RelativeToolTip": "backend\\Tests\\SalaryTests.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAvwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T12:43:52.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TransactionTests.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Tests\\TransactionTests.cs",
+              "RelativeDocumentMoniker": "backend\\Tests\\TransactionTests.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Tests\\TransactionTests.cs",
+              "RelativeToolTip": "backend\\Tests\\TransactionTests.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T15:33:12.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlannedTransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\PlannedTransactionController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\PlannedTransactionController.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\PlannedTransactionController.cs",
+              "RelativeToolTip": "backend\\Controllers\\PlannedTransactionController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T15:14:02.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "backend\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T15:10:42.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalaryController.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\SalaryController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\SalaryController.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\SalaryController.cs",
+              "RelativeToolTip": "backend\\Controllers\\SalaryController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwCYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T11:52:30.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SavingController.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\SavingController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\SavingController.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\SavingController.cs",
+              "RelativeToolTip": "backend\\Controllers\\SavingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:13:56.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "backend\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowEkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:03:31.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\Account.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\Account.cs",
+              "RelativeToolTip": "backend\\Models\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T14:55:35.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SalaryMonth.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\SalaryMonth.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\SalaryMonth.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\SalaryMonth.cs",
+              "RelativeToolTip": "backend\\Models\\SalaryMonth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T11:48:33.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\Transaction.cs",
+              "RelativeToolTip": "backend\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:14:06.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Services\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "backend\\Services\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Services\\AppDbContext.cs",
+              "RelativeToolTip": "backend\\Services\\AppDbContext.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAkwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:23:36.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransactionSchedulerService.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Services\\TransactionSchedulerService.cs",
+              "RelativeDocumentMoniker": "backend\\Services\\TransactionSchedulerService.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Services\\TransactionSchedulerService.cs",
+              "RelativeToolTip": "backend\\Services\\TransactionSchedulerService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAkwLYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T15:16:26.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RecurringTransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\RecurringTransactionController.cs",
+              "RelativeDocumentMoniker": "backend\\Controllers\\RecurringTransactionController.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Controllers\\RecurringTransactionController.cs",
+              "RelativeToolTip": "backend\\Controllers\\RecurringTransactionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T15:14:26.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SalaryCalculationService.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Services\\SalaryCalculationService.cs",
+              "RelativeDocumentMoniker": "backend\\Services\\SalaryCalculationService.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Services\\SalaryCalculationService.cs",
+              "RelativeToolTip": "backend\\Services\\SalaryCalculationService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T11:51:39.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SalaryCalculationMethod.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\SalaryCalculationMethod.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\SalaryCalculationMethod.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\SalaryCalculationMethod.cs",
+              "RelativeToolTip": "backend\\Models\\SalaryCalculationMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T11:53:27.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Saving.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\Saving.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\Saving.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\Saving.cs",
+              "RelativeToolTip": "backend\\Models\\Saving.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T12:14:03.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\appsettings.json",
+              "RelativeDocumentMoniker": "backend\\appsettings.json",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\appsettings.json",
+              "RelativeToolTip": "backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T17:44:59.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SalaryProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\SalaryProfile.cs",
+              "RelativeDocumentMoniker": "backend\\Models\\SalaryProfile.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Models\\SalaryProfile.cs",
+              "RelativeToolTip": "backend\\Models\\SalaryProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T11:48:03.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "backend\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "backend\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T17:45:04.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Program.cs",
+              "RelativeDocumentMoniker": "backend\\Program.cs",
+              "ToolTip": "C:\\Users\\Davare\\Documents\\net-budgeting\\backend\\backend\\Program.cs",
+              "RelativeToolTip": "backend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T11:57:45.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
